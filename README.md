@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi there, my name is Alejandro Espinoza
 
 <div align="center">
 	<img src="Title.gif" alt="welcome to my github profile">
